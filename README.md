@@ -9,7 +9,7 @@
 
 # Spread the Passion
 
-A one page website, in English and Arabic, for Spread the Passion, a Kuwaiti not-for-profit founded in 2010 that connects volunteers with work that needs them. It tells who they are, what they have worked on and with whom, and how to volunteer.
+A one-page website, in English and Arabic, for Spread the Passion, a Kuwaiti not-for-profit founded in 2010 that connects volunteers with work that needs them. It tells who they are, what they have worked on and with whom, and how to volunteer.
 
 See it at [siteq8.github.io/sp](https://siteq8.github.io/sp/). A link with `?lang=ar` opens the Arabic side, and the choice is kept for the next visit. The organization's own website is [spreadthepassion.org](https://spreadthepassion.org).
 
@@ -59,6 +59,6 @@ A page in Arabic and English about Spread the Passion, a Kuwaiti not-for-profit,
 </div>
 <!-- /about -->
 
-## Licence
+## License
 
-The code is under the MIT licence, see [LICENSE](LICENSE). The name and the logo belong to Spread the Passion.
+The code is under the MIT license, see [LICENSE](LICENSE). The name and the logo belong to Spread the Passion.
